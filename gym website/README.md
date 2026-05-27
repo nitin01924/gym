@@ -167,4 +167,8 @@ public/index.html
 - Real Video Integration
 
 ---
+<div align="center">
 
+### ❤️ Built by Nitin Kumar
+
+</div>
