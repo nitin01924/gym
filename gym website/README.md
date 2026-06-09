@@ -151,8 +151,8 @@ public/index.html
 
 <div align="center">
 
-📧 info@gt-fitness.com  
-📞 +1 (555) 123-4567  
+📧 available_soon 
+📞 available_soon
 
 </div>
 
